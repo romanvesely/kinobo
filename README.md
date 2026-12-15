@@ -58,13 +58,8 @@ narrower line height and added weight). The interface uses Atkinson Hyperlegible
 OpenDyslexic is there for readers who prefer it. All three are free software under the
 SIL Open Font License (see `fonts/README.md`) and are in `fonts/` of this repository.
 
-Kinobo uses every font in the device's `fonts` folder and lists it in the Aa menu. If you
-want other fonts, for example Bookerly or Ember, get them yourself from the font package
-on this page and put the files in `KOBOeReader/.adds/kinobo/fonts/`:
-
-https://developer.amazon.com/en-US/alexa/branding/echo-guidelines/identity-guidelines/typography
-
-Kinobo does not include those fonts and never downloads them.
+Kinobo uses every font in the device's `fonts` folder and lists it in the Aa menu. To use
+other fonts, put the font files in `KOBOeReader/.adds/kinobo/fonts/`.
 
 ## License
 
