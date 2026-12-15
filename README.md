@@ -11,31 +11,34 @@ documentation, the project page and the free fonts that go with it.
 
 | Home | Library | Reading |
 |---|---|---|
-| ![Home](docs/screenshots/01-startseite.png) | ![Library](docs/screenshots/02-bibliothek.png) | ![Reading](docs/screenshots/03-lesen.png) |
+| ![Home](docs/screenshots/01-home.png) | ![Library](docs/screenshots/02-library.png) | ![Reading](docs/screenshots/03-reading.png) |
 
 | Font menu | Settings | USB mode |
 |---|---|---|
-| ![Font menu](docs/screenshots/04-schrift-menue.png) | ![Settings](docs/screenshots/05-einstellungen.png) | ![USB mode](docs/screenshots/06-usb-modus.png) |
+| ![Font menu](docs/screenshots/04-font-menu.png) | ![Settings](docs/screenshots/05-settings.png) | ![USB mode](docs/screenshots/06-usb-mode.png) |
 
-The screenshots are made on a PC with public-domain books and show the German interface.
+The screenshots are made on a PC with public-domain books and show the English interface.
 
 ## Install
 
 1. Install [NickelMenu](https://pgaskin.net/NickelMenu/).
 2. Download `KoboRoot.tgz` from the [latest release](https://github.com/romanvesely/kinobo/releases/latest),
    copy it to `KOBOeReader/.kobo/`, eject, and let the Kobo restart.
-   It installs Kinobo to `/mnt/onboard/.adds/kinobo/` and adds a menu entry "Kinobo".
-3. Copy the files from `fonts/` of this repository to `KOBOeReader/.adds/kinobo/fonts/`
-   (see "Fonts" below).
-4. Start Kinobo from NickelMenu.
+   It installs Kinobo with its free fonts to `/mnt/onboard/.adds/kinobo/` and adds a menu entry "Kinobo".
+3. Start Kinobo from NickelMenu.
+
+## Language
+
+Kinobo comes in German and English. To switch, tap Settings › Device options ›
+Languages and keyboard › Language, pick the language and tap Save; the Kobo restarts.
 
 ## Updates over Wi-Fi
 
 Kinobo checks the latest release of this repository at start and at most every 24 hours
 after waking up. If the release is newer, it downloads the package, verifies its checksum
 and its signature (the public key is built into Kinobo), and switches to the new version
-the next time the device wakes up. To do it right away, tap Einstellungen › Geräteoptionen ›
-Software-Updates, confirm, and an install screen with a progress bar appears; Kinobo restarts
+the next time the device wakes up. To do it right away, tap Settings › Device options ›
+Software updates, confirm, and an install screen with a progress bar appears; Kinobo restarts
 when it is done. The previous program is kept and comes back on its own if the new one never
 shows its window.
 
@@ -45,18 +48,19 @@ mode it stays off.
 ## Books over USB
 
 1. Connect the Kobo to your computer with the USB cable while Kinobo runs.
-   Kinobo shows the "USB-Modus" screen and your computer sees the Kobo as a drive.
+   Kinobo shows the "USB Drive Mode" screen and your computer sees the Kobo as a drive.
 2. Copy your EPUB files to the drive.
-3. Tap "Verbindung trennen" (or pull the cable). Kinobo starts again and reads the new books.
+3. Tap "Disconnect" (or pull the cable). Kinobo starts again and reads the new books.
 
-You can also read the folder again at any time: Einstellungen › Geräteoptionen › Bibliothek neu einlesen.
+You can also read the folder again at any time: Settings › Device options › Rescan library.
 
 ## Fonts
 
 By default Kinobo reads in **ChareInk**, a free font for e-ink screens (Charis SIL with a
-narrower line height and added weight). The interface uses Atkinson Hyperlegible Next;
+narrower line height). The interface uses Atkinson Hyperlegible Next;
 OpenDyslexic is there for readers who prefer it. All three are free software under the
-SIL Open Font License (see `fonts/README.md`) and are in `fonts/` of this repository.
+SIL Open Font License (see `fonts/README.md`). They come with Kinobo and are also in
+`fonts/` of this repository.
 
 Kinobo uses every font in the device's `fonts` folder and lists it in the Aa menu. To use
 other fonts, put the font files in `KOBOeReader/.adds/kinobo/fonts/`.

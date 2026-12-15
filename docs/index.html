@@ -39,46 +39,48 @@ search, dictionary lookup, front light and Wi-Fi handling, and sleep.</p>
 </p>
 
 <div class="shots">
-<figure><img src="screenshots/01-startseite.png" alt="Home screen with the last opened book and recently added books" width="720" height="972"><figcaption>Home</figcaption></figure>
-<figure><img src="screenshots/02-bibliothek.png" alt="Library as a grid of covers" width="720" height="972"><figcaption>Library</figcaption></figure>
-<figure><img src="screenshots/03-lesen.png" alt="A reading page set in ChareInk" width="720" height="972"><figcaption>Reading</figcaption></figure>
-<figure><img src="screenshots/04-schrift-menue.png" alt="The font menu of a book with font family, size and weight" width="720" height="972"><figcaption>Font menu</figcaption></figure>
-<figure><img src="screenshots/05-einstellungen.png" alt="The settings list" width="720" height="972"><figcaption>Settings</figcaption></figure>
-<figure><img src="screenshots/06-usb-modus.png" alt="The USB mode screen with a disconnect button" width="720" height="972"><figcaption>USB mode</figcaption></figure>
+<figure><img src="screenshots/01-home.png" alt="Home screen with the last opened book and recently added books" width="720" height="972"><figcaption>Home</figcaption></figure>
+<figure><img src="screenshots/02-library.png" alt="Library as a grid of covers" width="720" height="972"><figcaption>Library</figcaption></figure>
+<figure><img src="screenshots/03-reading.png" alt="A reading page set in ChareInk" width="720" height="972"><figcaption>Reading</figcaption></figure>
+<figure><img src="screenshots/04-font-menu.png" alt="The font menu of a book with font family, size and weight" width="720" height="972"><figcaption>Font menu</figcaption></figure>
+<figure><img src="screenshots/05-settings.png" alt="The settings list" width="720" height="972"><figcaption>Settings</figcaption></figure>
+<figure><img src="screenshots/06-usb-mode.png" alt="The USB mode screen with a disconnect button" width="720" height="972"><figcaption>USB mode</figcaption></figure>
 </div>
-<p class="small">Screenshots are made on a PC with public-domain books and show the German interface.</p>
+<p class="small">Screenshots are made on a PC with public-domain books and show the English interface.</p>
 
 <h2>Install</h2>
 <ol>
 <li>Install <a href="https://pgaskin.net/NickelMenu/">NickelMenu</a>.</li>
 <li>Download <code>KoboRoot.tgz</code> from the <a href="https://github.com/romanvesely/kinobo/releases/latest">latest release</a>,
 copy it to <code>KOBOeReader/.kobo/</code>, eject, and let the Kobo restart. It installs Kinobo to
-<code>/mnt/onboard/.adds/kinobo/</code> and adds a menu entry "Kinobo".</li>
-<li>Copy the files from <a href="https://github.com/romanvesely/kinobo/tree/main/fonts"><code>fonts/</code></a> of the repository to
-<code>KOBOeReader/.adds/kinobo/fonts/</code>.</li>
+<code>/mnt/onboard/.adds/kinobo/</code> with its free fonts and adds a menu entry "Kinobo".</li>
 <li>Start Kinobo from NickelMenu.</li>
 </ol>
+
+<h2>Language</h2>
+<p>Kinobo comes in German and English. To switch, tap Settings &rsaquo; Device options &rsaquo; Languages and keyboard
+&rsaquo; Language, pick the language and tap Save; the Kobo restarts.</p>
 
 <h2>Updates over Wi-Fi</h2>
 <p>Kinobo checks the latest release at start and at most every 24 hours after waking up. If it is newer,
 Kinobo downloads the package, verifies its checksum and signature, and switches to the new version the next time
-the device wakes up. To do it right away, tap Einstellungen &rsaquo; Geräteoptionen &rsaquo; Software-Updates and confirm;
+the device wakes up. To do it right away, tap Settings &rsaquo; Device options &rsaquo; Software updates and confirm;
 an install screen with a progress bar appears, and Kinobo restarts when it is done. The previous program is kept and
 comes back on its own if the new one never shows its window.</p>
 <p>Wi-Fi is only switched on when needed and off again right after. In airplane mode it stays off.</p>
 
 <h2>Books over USB</h2>
 <ol>
-<li>Connect the Kobo to your computer with the USB cable while Kinobo runs. Kinobo shows the "USB-Modus" screen
+<li>Connect the Kobo to your computer with the USB cable while Kinobo runs. Kinobo shows the "USB Drive Mode" screen
 and your computer sees the Kobo as a drive.</li>
 <li>Copy your EPUB files to the drive.</li>
-<li>Tap "Verbindung trennen" (or pull the cable). Kinobo starts again and reads the new books.</li>
+<li>Tap "Disconnect" (or pull the cable). Kinobo starts again and reads the new books.</li>
 </ol>
 
 <h2>Fonts</h2>
 <p>By default Kinobo reads in <strong>ChareInk</strong>, a free font for e-ink screens. The interface uses Atkinson
 Hyperlegible Next, and OpenDyslexic is there for readers who prefer it. All three are free software under the SIL Open
-Font License and are in <code>fonts/</code> of the repository.</p>
+Font License. They come with Kinobo and are also in <code>fonts/</code> of the repository.</p>
 <p>Kinobo uses every font in the device's <code>fonts</code> folder and lists it in the Aa menu. To use other fonts,
 put the font files in <code>KOBOeReader/.adds/kinobo/fonts/</code>.</p>
 
