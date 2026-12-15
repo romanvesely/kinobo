@@ -5,7 +5,7 @@ from their official sources. Copy them to `KOBOeReader/.adds/kinobo/fonts/`; Kin
 
 | Files | Source | License |
 |---|---|---|
-| `ChareInk7SPW-{Regular,Italic,Bold,BoldItalic}.ttf` (version 7.000, "More Weight" set; Charis SIL 7 with narrower line height and added weight for e-ink) | https://www.mobileread.com/forums/showthread.php?t=184056 (JSWolf, "Improved Charis SIL with smallcaps") | `OFL-ChareInk.txt` (Reserved Font Names Charis and SIL) |
+| `ChareInk7SPW-{Regular,Italic,Bold,BoldItalic}.ttf` (version 7.000, "Less Weight" set; Charis SIL 7 with narrower line height for e-ink) | https://www.mobileread.com/forums/showthread.php?t=184056 (JSWolf, "Improved Charis SIL with smallcaps") | `OFL-ChareInk.txt` (Reserved Font Names Charis and SIL) |
 | `AtkinsonHyperlegibleNext.ttf`, `AtkinsonHyperlegibleNext-Italic.ttf` (variable), `AtkinsonHyperlegibleNext-Bold.ttf`, `AtkinsonHyperlegibleNext-BoldItalic.ttf` (version 2.001) | https://github.com/googlefonts/atkinson-hyperlegible-next | `OFL-AtkinsonHyperlegibleNext.txt` |
 | `OpenDyslexic-{Regular,Italic,Bold,BoldItalic}.otf` (version 0.990) | https://github.com/antijingoist/opendyslexic (`compiled/`) | `OFL-OpenDyslexic.txt` (Reserved Font Name OpenDyslexic) |
 
