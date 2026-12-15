@@ -4,6 +4,15 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.1.1 (2026-12-15)
+
+- Reading: the page-flip footer shows the chapter title and a progress line such as
+  "Loc 30 of 7492 | 5 min left in chapter | 0%"; the chapter arrows sit next to it.
+- Reading progress: the extra mode "Page in chapter" is removed; the modes and their order
+  match the reference, the default is "Location in book". A saved "Page in chapter" setting
+  switches to the default.
+- Empty screens (for example no collections yet) center their message; only the link is tappable.
+
 ## 1.1.0 (2026-12-15)
 
 - Notebook: chapter headings when sorted by location; each entry starts with its location and
