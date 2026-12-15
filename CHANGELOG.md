@@ -4,6 +4,14 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.2.0 (2026-12-15)
+
+- Page numbers: books with a page list show their printed page numbers ("Page 509 of 511").
+  For such books "Page in book" is the default reading progress; without a page list it is
+  dimmed, like on the reference.
+- Go to: choose page number or location; an invalid number keeps the dialog open with a message.
+- Restart: before the device restarts, a "Your device is restarting." screen appears.
+
 ## 1.1.1 (2026-12-15)
 
 - Reading: the page-flip footer shows the chapter title and a progress line such as
