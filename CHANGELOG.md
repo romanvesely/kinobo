@@ -4,6 +4,20 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.1.0 (2026-12-15)
+
+- Notebook: chapter headings when sorted by location; each entry starts with its location and
+  type ("Loc 80 | Highlight") and has a menu with Delete; notes show "Note:" before the text.
+- Reading: the arrows in the page-flip footer go to the previous and next chapter (or a nearer
+  waypoint) and are dimmed when there is nowhere to go; the "Back to …" button stays.
+- Dictionary card while reading: a menu with "Open dictionary" and "Change dictionary"; the
+  choice is remembered per book, the default is the dictionary in the book's language.
+- Collections: a Collections view, favorite collections with a star, a row of collections in the
+  library, and "Add or remove content" to put several books into a collection at once. New
+  settings page for collections.
+- Search: the Dictionary card from 1.0.9 is removed again; the reference shows it only in the
+  kids profile.
+
 ## 1.0.9 (2026-12-15)
 
 - Search: recent searches are kept across restarts (up to six); "Clear history" empties the list.
