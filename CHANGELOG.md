@@ -4,6 +4,13 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.2.1 (2026-12-15)
+
+- Books with page numbers: the back button reads "Back to page …" and the notebook shows
+  "Page …" instead of locations (locations before the first page mark and in "Location in book").
+- Tapping: links in the text react within the same distance as on the reference; tapping a
+  highlight needs a direct hit.
+
 ## 1.2.0 (2026-12-15)
 
 - Page numbers: books with a page list show their printed page numbers ("Page 509 of 511").
