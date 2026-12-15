@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinobo - a reader for the Kobo Clara 2E</title>
+<meta name="description" content="Kinobo is a reader for the Kobo Clara 2E with its own EPUB typesetting, library, search and dictionary lookup. It runs next to Kobo's own software.">
+<style>
+:root { color-scheme: light dark; --fg: #1b1b1b; --bg: #fafaf8; --mute: #5c5c5c; --line: #d4d4cf; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --fg: #ececec; --bg: #161616; --mute: #a0a0a0; --line: #343434; --card: #1f1f1f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.6 Georgia, Times, serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2.6rem; margin: 0 0 .3rem; letter-spacing: .01em; }
+h2 { font-size: 1.4rem; margin: 2.6rem 0 .6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.lead { font-size: 1.2rem; color: var(--mute); margin: 0 0 1.5rem; }
+a { color: inherit; text-underline-offset: 3px; }
+code { font: .9em ui-monospace, Menlo, Consolas, monospace; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: .05em .35em; }
+.button { display: inline-block; margin: .4rem .5rem .4rem 0; padding: .55rem 1.1rem; border: 2px solid var(--fg); border-radius: 6px; text-decoration: none; font-weight: bold; }
+.button.primary { background: var(--fg); color: var(--bg); }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 1.5rem 0 .5rem; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+figcaption { font-size: .85rem; color: var(--mute); margin-top: .35rem; text-align: center; }
+ol li, ul li { margin: .35rem 0; }
+.small { font-size: .9rem; color: var(--mute); }
+</style>
+</head>
+<body>
+<main>
+<h1>Kinobo</h1>
+<p class="lead">A reader for the Kobo Clara 2E.</p>
+<p>Kinobo runs next to Kobo's own software: you start it from NickelMenu, and when you quit it,
+Nickel comes back. It has its own typesetting engine for EPUB, a library with collections,
+search, dictionary lookup, front light and Wi-Fi handling, and sleep.</p>
+<p>
+<a class="button primary" href="https://github.com/romanvesely/kinobo/releases/latest">Download the latest release</a>
+<a class="button" href="https://github.com/romanvesely/kinobo">Repository</a>
+</p>
+
+<div class="shots">
+<figure><img src="screenshots/01-startseite.png" alt="Home screen with the last opened book and recently added books" width="720" height="972"><figcaption>Home</figcaption></figure>
+<figure><img src="screenshots/02-bibliothek.png" alt="Library as a grid of covers" width="720" height="972"><figcaption>Library</figcaption></figure>
+<figure><img src="screenshots/03-lesen.png" alt="A reading page set in ChareInk" width="720" height="972"><figcaption>Reading</figcaption></figure>
+<figure><img src="screenshots/04-schrift-menue.png" alt="The font menu of a book with font family, size and weight" width="720" height="972"><figcaption>Font menu</figcaption></figure>
+<figure><img src="screenshots/05-einstellungen.png" alt="The settings list" width="720" height="972"><figcaption>Settings</figcaption></figure>
+<figure><img src="screenshots/06-usb-modus.png" alt="The USB mode screen with a disconnect button" width="720" height="972"><figcaption>USB mode</figcaption></figure>
+</div>
+<p class="small">Screenshots are made on a PC with public-domain books and show the German interface.</p>
+
+<h2>Install</h2>
+<ol>
+<li>Install <a href="https://pgaskin.net/NickelMenu/">NickelMenu</a>.</li>
+<li>Download <code>KoboRoot.tgz</code> from the <a href="https://github.com/romanvesely/kinobo/releases/latest">latest release</a>,
+copy it to <code>KOBOeReader/.kobo/</code>, eject, and let the Kobo restart. It installs Kinobo to
+<code>/mnt/onboard/.adds/kinobo/</code> and adds a menu entry "Kinobo".</li>
+<li>Copy the files from <a href="https://github.com/romanvesely/kinobo/tree/main/fonts"><code>fonts/</code></a> of the repository to
+<code>KOBOeReader/.adds/kinobo/fonts/</code>.</li>
+<li>Start Kinobo from NickelMenu.</li>
+</ol>
+
+<h2>Updates over Wi-Fi</h2>
+<p>Kinobo checks the latest release at start and at most every 24 hours after waking up. If it is newer,
+Kinobo downloads the package, verifies its checksum and signature, and switches to the new version the next time
+the device wakes up. To do it right away, tap Einstellungen &rsaquo; Geräteoptionen &rsaquo; Software-Updates and confirm;
+an install screen with a progress bar appears, and Kinobo restarts when it is done. The previous program is kept and
+comes back on its own if the new one never shows its window.</p>
+<p>Wi-Fi is only switched on when needed and off again right after. In airplane mode it stays off.</p>
+
+<h2>Books over USB</h2>
+<ol>
+<li>Connect the Kobo to your computer with the USB cable while Kinobo runs. Kinobo shows the "USB-Modus" screen
+and your computer sees the Kobo as a drive.</li>
+<li>Copy your EPUB files to the drive.</li>
+<li>Tap "Verbindung trennen" (or pull the cable). Kinobo starts again and reads the new books.</li>
+</ol>
+
+<h2>Fonts</h2>
+<p>By default Kinobo reads in <strong>ChareInk</strong>, a free font for e-ink screens. The interface uses Atkinson
+Hyperlegible Next, and OpenDyslexic is there for readers who prefer it. All three are free software under the SIL Open
+Font License and are in <code>fonts/</code> of the repository.</p>
+<p>Kinobo uses every font in the device's <code>fonts</code> folder and lists it in the Aa menu. If you want other fonts,
+for example Bookerly or Ember, get them yourself from the font package on the page below and put the files in
+<code>KOBOeReader/.adds/kinobo/fonts/</code>. Kinobo does not include those fonts and never downloads them.</p>
+<p class="small"><a href="https://developer.amazon.com/en-US/alexa/branding/echo-guidelines/identity-guidelines/typography">https://developer.amazon.com/en-US/alexa/branding/echo-guidelines/identity-guidelines/typography</a></p>
+
+<h2>License</h2>
+<p>MIT. The fonts have their own licenses (SIL Open Font License 1.1). Kinobo is not affiliated with, endorsed or
+sponsored by Kobo (Rakuten Kobo). Kobo is a trademark of Rakuten Kobo.</p>
+</main>
+</body>
+</html>
