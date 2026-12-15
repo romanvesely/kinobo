@@ -32,6 +32,13 @@ The screenshots are made on a PC with public-domain books and show the English i
 Kinobo comes in German and English. To switch, tap Settings › Device options ›
 Languages and keyboard › Language, pick the language and tap Save; the Kobo restarts.
 
+## Dictionaries
+
+Kinobo looks up words in the free dictionaries of [reader.dict](https://www.reader-dict.com/),
+made from Wiktionary (CC BY-SA 4.0). To get one, tap Library › Dictionaries and tap a language;
+Kinobo downloads it directly from reader.dict and switches Wi-Fi on for it. A book uses the
+dictionary of its language.
+
 ## Updates over Wi-Fi
 
 Kinobo checks the latest release of this repository at start and at most every 24 hours
