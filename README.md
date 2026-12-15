@@ -19,6 +19,8 @@ documentation, the project page and the free fonts that go with it.
 
 The screenshots are made on a PC with public-domain books and show the English interface.
 
+What came with each version: [CHANGELOG.md](CHANGELOG.md).
+
 ## Install
 
 1. Install [NickelMenu](https://pgaskin.net/NickelMenu/).

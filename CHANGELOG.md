@@ -1,0 +1,87 @@
+# Changelog
+
+What came with each version of Kinobo, newest first. The program itself is in the
+[releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
+there, so this file is the full history.
+
+## 1.0.9 (2026-12-15)
+
+- Search: recent searches are kept across restarts (up to six); "Clear history" empties the list.
+- Search: a Dictionary card in the library search opens a list of headwords from the installed
+  dictionaries; tap one to see its definition.
+- Notebook: filter by highlights, notes and bookmarks; sort by location, date created or date
+  modified, ascending or descending; each entry shows its date.
+- Waypoints: up to three jump points per book are remembered, also after a restart, and shown as
+  marks on the location slider. The back button reads "Back to …".
+- Vocabulary Builder: marking a flashcard as mastered shows a notice with Undo. The header buttons
+  are Sort, Flashcards, About and Close.
+- Wi-Fi list: subheading, "No networks available" when nothing is found, "Other…" before "Rescan".
+
+## 1.0.8 (2026-12-15)
+
+- Keyboard: the English interface uses a US layout (QWERTY, "SPACE", $ and & on the number
+  layer). New page Settings › Language & Keyboard › Keyboards; with two keyboards selected, a
+  language key switches between them.
+- Vocabulary Builder: filter (All, Learning, Mastered), sort, words by book and by language,
+  word details with definition and usage, mark as mastered, delete, flashcards, About page.
+- Library: filter chips are paged and never cut off.
+- Reading: the "more" menu shows full entry names; the dictionary card is 45 % of the screen
+  height (80 % expanded); bold strength per level matches the reference.
+- Highlights are a solid gray fill, search hits a darker gray background, both without a frame.
+- Settings: list text is centered vertically.
+
+## 1.0.7 (2026-12-15)
+
+- Collections: adding a book opens a full-screen picker with checkboxes.
+- Selection: the bar above a text selection matches the reference layout.
+- Storage: the storage page shows the space used by books and the free space.
+- Wi-Fi: "Other…" opens a form for hidden networks (name, security, password).
+- Aa menu: subpages have their own header with a back arrow.
+- Paragraph spacing uses one em per level.
+- German hyphenation uses the free LibreOffice patterns (LGPL 2.1 or later, license included).
+
+## 1.0.6 (2026-12-15)
+
+- Wi-Fi: Kinobo waits until the network is ready before an update, sync or dictionary download,
+  and tries once more if the server name is not found.
+- The Wi-Fi list keeps Wi-Fi on while it is open.
+- Dictionary lists are sorted by the displayed language name.
+
+## 1.0.5 (2026-12-15)
+
+Includes 1.0.4, which was not released on its own.
+
+- Dictionaries: download free dictionaries from [reader.dict](https://www.reader-dict.com)
+  directly on the device (Library › Dictionaries). Tap a word while reading to look it up;
+  the card opens to a full view.
+- The USB screen follows the interface language.
+- ChareInk uses the Less Weight set.
+
+## 1.0.3 (2026-12-15)
+
+- Opening the sleep cover wakes the device, closing it puts it to sleep.
+- Many sizes, spacings and texts aligned with the reference.
+- ChareInk is the default reading font; the free fonts come with Kinobo.
+
+## 1.0.2 (2026-12-15)
+
+- Books over USB: connect to a computer and confirm the USB screen to copy books.
+- Software updates: tapping "Software updates" shows the search, a dialog with the new version,
+  an install screen with a progress bar, and a restart.
+- Releases are signed; Kinobo checks checksum and signature before installing.
+- If a new version does not start, the previous one comes back on its own.
+- More robust handling of damaged data files and renamed books.
+
+## 1.0.1 (2026-12-15)
+
+- The search field reads "Search Kobo".
+- The library scrollbar on the right can be dragged.
+- Going to sleep no longer blocks the screen; the power button cancels it right away.
+- The airplane icon only shows when airplane mode is switched on.
+- The charging light behaves like on the stock software.
+
+## 1.0.0 (2026-12-15)
+
+- First release: EPUB reader with its own typesetting engine, library with collections, search,
+  dictionary lookup, front light, Wi-Fi, sleep, font choice, and updates over Wi-Fi. Starts from
+  NickelMenu; quitting brings Nickel back.
