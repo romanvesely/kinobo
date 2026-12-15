@@ -68,7 +68,7 @@ Kinobo does not include those fonts and never downloads them.
 
 ## License
 
-MIT, see `LICENSE`. The fonts in `fonts/` have their own licenses (SIL Open Font License 1.1,
+The fonts in `fonts/` have their own licenses (SIL Open Font License 1.1,
 texts next to the files).
 
 Kinobo is not affiliated with, endorsed or sponsored by Kobo (Rakuten Kobo).
