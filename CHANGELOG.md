@@ -4,6 +4,19 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.2.2 (2026-12-16)
+
+- Settings: "Back" returns to the page you came from (for example Accessibility › Appearance ›
+  Back now lands in Accessibility again).
+- Device options: order as on the reference; "Quit Kinobo" moved to the end. "Rescan library"
+  is gone, books are picked up automatically on start, after USB and after syncing.
+- Power saver works: off skips deep sleep, so the device wakes faster but uses more battery
+  while asleep.
+- Layout size: Standard or Large, applied at once to the interface (book text keeps its size).
+- Features the device lacks are hidden instead of greyed out: orientation lock (no motion
+  sensor), animations, "Sync" without a BookOrbit account. The page is called "Wi-Fi" until
+  Bluetooth arrives. Row descriptions are no longer cut off.
+
 ## 1.2.1 (2026-12-15)
 
 - Books with page numbers: the back button reads "Back to page …" and the notebook shows
