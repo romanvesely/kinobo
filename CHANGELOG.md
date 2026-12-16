@@ -4,6 +4,11 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.9.0 (2026-12-16)
+
+- Landscape: the Aa sheet now takes at most 80 % of the screen height and its content scrolls
+  below the tabs, so every row is reachable with a large layout size or ADHD reading turned on.
+
 ## 1.8.0 (2026-12-16)
 
 - Reading progress (Aa › More › Reading progress) now offers: Page in chapter, Page in book,
