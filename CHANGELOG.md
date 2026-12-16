@@ -4,6 +4,17 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.1.0 (2026-12-16)
+
+- Browser: Chinese, Japanese, Korean and Arabic now show on websites. The free Noto fonts are
+  loaded together with the engine (about 57 MB more); if the engine is already installed, the
+  browser start page offers to load just the fonts.
+- VoiceView: a swipe now always moves to the next or previous item, wherever it starts, and
+  icon buttons (close, menu, search, table of contents, back, bookmark and more) are announced
+  by name.
+- Library filter: "Documents" and "Samples" without items are dimmed and cannot be tapped.
+- "Popular highlights" in the book menu opens its page and says when a book has none.
+
 ## 2.0.0 (2026-12-16)
 
 - New browser engine: the browser can now use Chromium (CEF 156), so current websites look
