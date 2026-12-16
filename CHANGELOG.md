@@ -4,6 +4,18 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.3.0 (2026-12-16)
+
+- My Account: connect your own BookOrbit server on the device. Settings › My Account › Sign in
+  with an existing account, then server address, user name and password. Kinobo checks the
+  sign-in, stores only a key derived from the password and starts syncing. "Deregister device"
+  removes the account; books and reading positions stay on the device. See "Connect BookOrbit"
+  in the README.
+- Without an account the sync quick action is off, as on the reference.
+- Settings: the scroll column only appears when a page does not fit on one screen.
+- Layout size Large: the book menu leaves the status bar free, the sort sheet fits its content,
+  the reading toolbar gives the title more room.
+
 ## 1.2.2 (2026-12-16)
 
 - Settings: "Back" returns to the page you came from (for example Accessibility › Appearance ›
