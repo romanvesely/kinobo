@@ -4,6 +4,18 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.8.0 (2026-12-16)
+
+- Reading progress (Aa › More › Reading progress) now offers: Page in chapter, Page in book,
+  Time left in chapter, Time left in book, None. Location is gone.
+- Pages are screen pages: the number of page turns with your current font and layout, e.g.
+  "Page 296 of 921" or "Page 10 of 17 in chapter". Page 1 is the first page of the book's main
+  text; cover, title pages and table of contents have no page number.
+- The total is counted in the background after a book is opened or the layout changes and
+  then kept; until it is known, only the current page is shown. Go to › Page, the notebook and
+  "Back to page" use the same page numbers.
+- Settings: a stored "Location" choice becomes "Page in book".
+
 ## 1.7.0 (2026-12-16)
 
 - VoiceView screen reader: Settings › Accessibility › VoiceView reads the screen aloud
