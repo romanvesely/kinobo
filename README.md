@@ -63,6 +63,25 @@ mode it stays off.
 
 You can also read the folder again at any time: Settings › Device options › Rescan library.
 
+## Connect BookOrbit (optional)
+
+If you run your own BookOrbit server, books from your library land on the device automatically,
+and your reading position is synced in both directions.
+
+1. In BookOrbit (web interface, section KOReader), create a KOReader sync user with a password.
+2. On the device (Kinobo 1.3.0 or later): Settings › My Account › Sign in with an existing account.
+   Enter the server address (e.g. `https://books.example.org`), the user name and the password.
+   Kinobo switches Wi-Fi on for the check, stores only a key derived from the password, and then syncs.
+3. To sign out: Settings › My Account › Deregister device. Books and reading positions stay on the device.
+
+Without typing on the device, put a file `bookorbit.env` in `KOBOeReader/.adds/kinobo/` over USB:
+
+```
+ORBIT_URL=https://books.example.org/api/v1
+ORBIT_USER=your-koreader-user
+ORBIT_KEY=<MD5 of the password>
+```
+
 ## Fonts
 
 By default Kinobo reads in **ChareInk**, a free font for e-ink screens (Charis SIL with a

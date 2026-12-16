@@ -82,6 +82,21 @@ and your computer sees the Kobo as a drive.</li>
 <li>Tap "Disconnect" (or pull the cable). Kinobo starts again and reads the new books.</li>
 </ol>
 
+<h2>Connect BookOrbit (optional)</h2>
+<p>If you run your own BookOrbit server, books from your library land on the device automatically, and your reading
+position is synced in both directions.</p>
+<ol>
+<li>In BookOrbit (web interface, section KOReader), create a KOReader sync user with a password.</li>
+<li>On the device (Kinobo 1.3.0 or later): Settings &rsaquo; My Account &rsaquo; Sign in with an existing account.
+Enter the server address (e.g. <code>https://books.example.org</code>), the user name and the password. Kinobo switches
+Wi-Fi on for the check, stores only a key derived from the password, and then syncs.</li>
+<li>To sign out: Settings &rsaquo; My Account &rsaquo; Deregister device. Books and reading positions stay on the device.</li>
+</ol>
+<p>Without typing on the device, put a file <code>bookorbit.env</code> in <code>KOBOeReader/.adds/kinobo/</code> over USB:</p>
+<pre><code>ORBIT_URL=https://books.example.org/api/v1
+ORBIT_USER=your-koreader-user
+ORBIT_KEY=&lt;MD5 of the password&gt;</code></pre>
+
 <h2>Fonts</h2>
 <p>By default Kinobo reads in <strong>ChareInk</strong>, a free font for e-ink screens. The interface uses Atkinson
 Hyperlegible Next, and OpenDyslexic is there for readers who prefer it. All three are free software under the SIL Open
