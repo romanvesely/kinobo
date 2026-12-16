@@ -4,6 +4,13 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.10.0 (2026-12-16)
+
+- Page turn animations (Aa › More) now work: when turned on, the new page sweeps in as a band
+  of vertical strips in the direction you turn (forward from right to left, back from left to
+  right). Off by default; not shown in dark mode.
+- The browser is back: versions 1.8.0 and 1.9.0 were built without it by mistake.
+
 ## 1.9.0 (2026-12-16)
 
 - Landscape: the Aa sheet now takes at most 80 % of the screen height and its content scrolls
