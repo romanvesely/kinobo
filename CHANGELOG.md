@@ -4,6 +4,15 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.5.0 (2026-12-16)
+
+- Bluetooth: turn it on in Settings › Wi-Fi & Bluetooth or in the quick actions, find and
+  pair headphones and speakers, connect, disconnect or forget them. A paired device reconnects
+  by itself after waking.
+- Wi-Fi works like on the reference: it stays connected while the device is awake, turns off
+  while asleep and reconnects on waking. Airplane mode is the only switch and also turns off
+  Bluetooth. The status bar shows the real signal strength.
+
 ## 1.4.0 (2026-12-16)
 
 - Orientation: Aa › Layout › Orientation switches the reading view between portrait and
