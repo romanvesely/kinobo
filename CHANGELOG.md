@@ -4,6 +4,19 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.0.0 (2026-12-16)
+
+- New browser engine: the browser can now use Chromium (CEF 156), so current websites look
+  like they do on a phone. The first time you open the browser, Kinobo asks whether to load the
+  engine; the device then downloads it once directly from the servers of the CEF project and of
+  Debian (about 320 MB, a few minutes) and keeps it (about 245 MB). Until then, or if you say
+  no, the browser works as before.
+- The engine runs as its own program with limited rights and is closed completely when you
+  leave the browser, so its memory is freed again.
+- Address bar: tapping it selects the address, typing replaces it.
+- Page turn animations and their row in Aa › More were removed.
+- Known gap: Arabic, Chinese, Japanese and Korean characters on websites show as boxes.
+
 ## 1.10.0 (2026-12-16)
 
 - Page turn animations (Aa › More) now work: when turned on, the new page sweeps in as a band
