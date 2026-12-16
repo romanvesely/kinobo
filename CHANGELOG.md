@@ -4,6 +4,12 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.4.0 (2026-12-16)
+
+- Orientation: Aa › Layout › Orientation switches the reading view between portrait and
+  landscape (the device has no motion sensor, so it is chosen by hand). Your place in the book
+  is kept; the choice is remembered. Library, settings and other screens stay upright.
+
 ## 1.3.0 (2026-12-16)
 
 - My Account: connect your own BookOrbit server on the device. Settings › My Account › Sign in
