@@ -4,6 +4,14 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.2.1 (2026-12-16)
+
+- Faster start with many books: Kinobo remembers title, author and cover of each book and
+  only reads a book again when it was added or changed (with about 100 books the start was
+  several seconds slower before).
+- After an update, Kinobo restarts on the next wake-up only when it really needs to; new files
+  for the browser engine or speech output no longer cause a restart.
+
 ## 2.2.0 (2026-12-16)
 
 - BookOrbit sync now works in both directions:
