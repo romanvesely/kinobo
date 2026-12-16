@@ -4,6 +4,22 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.2.0 (2026-12-16)
+
+- BookOrbit sync now works in both directions:
+  - Reading position: Kinobo fetches the position when you open a book and sends it when you
+    close the book or the device goes to sleep (only if Wi-Fi is already on). If BookOrbit is
+    further along, Kinobo asks whether to go to the last page read instead of jumping.
+  - Read status: "reading", "read" and "unread" go both ways; the newer change wins. A book
+    set to unread in BookOrbit leaves "Jump back in". Resetting a book in BookOrbit moves it
+    back to the start on the device.
+  - Reading time: Kinobo sends reading sessions, so BookOrbit's statistics (streak, reading
+    rhythm, pages per month and more) fill up from reading on the device.
+  - Highlights, notes and bookmarks go both ways, including deletions; highlights made in the
+    BookOrbit web reader appear on the device.
+  - A book deleted on the device is downloaded again on the next sync as long as it is in
+    BookOrbit; to remove it for good, remove it in BookOrbit.
+
 ## 2.1.1 (2026-12-16)
 
 - Home: a book you only opened (without turning a page) now stays at the front of "Jump back
