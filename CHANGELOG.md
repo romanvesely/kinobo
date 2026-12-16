@@ -4,6 +4,15 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.7.0 (2026-12-16)
+
+- VoiceView screen reader: Settings › Accessibility › VoiceView reads the screen aloud
+  through a paired Bluetooth speaker or headphones. Tap an item to hear it, swipe to move to
+  the next or previous item, double-tap to activate it. Voice volume and speed can be set.
+  Without a Bluetooth audio device, turning it on opens the Bluetooth devices page.
+- Speech is done on the device (SVOX Pico voices for German and English); nothing is sent
+  anywhere.
+
 ## 1.6.0 (2026-12-16)
 
 - Browser: the "Browser" quick action opens a web browser with address bar, back, forward,
