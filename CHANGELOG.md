@@ -4,6 +4,15 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 1.6.0 (2026-12-16)
+
+- Browser: the "Browser" quick action opens a web browser with address bar, back, forward,
+  reload, bookmarks, history and browser settings (JavaScript, images, search engine, clear
+  history and cookies).
+- Article mode (menu › Article mode) shows the text and pictures of a page cleanly, like a
+  book page; "Web mode" goes back to the full page. Modern page layouts can look simpler in
+  web mode than on a desktop browser.
+
 ## 1.5.0 (2026-12-16)
 
 - Bluetooth: turn it on in Settings › Wi-Fi & Bluetooth or in the quick actions, find and
