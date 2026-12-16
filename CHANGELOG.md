@@ -4,6 +4,12 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.1.1 (2026-12-16)
+
+- Home: a book you only opened (without turning a page) now stays at the front of "Jump back
+  in" after Kinobo restarts, for example after an update. Syncing still counts only real
+  reading.
+
 ## 2.1.0 (2026-12-16)
 
 - Browser: Chinese, Japanese, Korean and Arabic now show on websites. The free Noto fonts are
