@@ -4,6 +4,15 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.2.2 (2026-12-17)
+
+- More reliable Wi-Fi when the device goes to sleep right after waking up: Kinobo now waits
+  until the Wi-Fi driver has finished loading before switching Wi-Fi off again, and keeps the
+  same pauses between the individual steps as the Kobo software. Before, opening and quickly
+  closing the cover could leave the device frozen with the light on.
+- Log lines about power, Wi-Fi and Bluetooth are written to storage right away, so they are
+  not lost if the device has to be forced off.
+
 ## 2.2.1 (2026-12-16)
 
 - Faster start with many books: Kinobo remembers title, author and cover of each book and
