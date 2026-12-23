@@ -4,6 +4,17 @@ What came with each version of Kinobo, newest first. The program itself is in th
 [releases](https://github.com/romanvesely/kinobo/releases); only the latest release is kept
 there, so this file is the full history.
 
+## 2.3.0 (2026-12-23)
+
+- Kinobo now also runs on the **Kobo Clara Colour**. One package fits both devices.
+  - Covers, pictures and text colours in books, links and highlights appear in colour, in light
+    and dark mode. Highlights: yellow, orange, aqua and pink.
+  - New setting Color Style with Standard and Vivid.
+  - Quitting Kinobo restarts the device, because Kobo's software can only be started once per boot there.
+  - Wi-Fi works if it was on in Kobo's software before Kinobo was started. Bluetooth audio does
+    not work on the Clara Colour yet.
+- Clara 2E: looks and works as before.
+
 ## 2.2.2 (2026-12-17)
 
 - More reliable Wi-Fi when the device goes to sleep right after waking up: Kinobo now waits

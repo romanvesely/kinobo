@@ -1,7 +1,7 @@
 # Kinobo
 
-A reader for the **Kobo Clara 2E**. Kinobo runs next to Kobo's own software: you start it
-from NickelMenu, and when you quit it, Nickel comes back. It has its own typesetting engine
+A reader for the **Kobo Clara 2E** and the **Kobo Clara Colour**. Kinobo runs next to Kobo's
+own software: you start it from NickelMenu, and when you quit it, Nickel comes back. It has its own typesetting engine
 for EPUB, a library with collections, search, dictionary lookup, front light and Wi-Fi
 handling, sleep, and reads in the font you pick.
 
@@ -28,6 +28,16 @@ What came with each version: [CHANGELOG.md](CHANGELOG.md).
    copy it to `KOBOeReader/.kobo/`, eject, and let the Kobo restart.
    It installs Kinobo with its free fonts to `/mnt/onboard/.adds/kinobo/` and adds a menu entry "Kinobo".
 3. Start Kinobo from NickelMenu.
+
+One package fits both devices; Kinobo recognises the device when it starts.
+
+### On the Clara Colour
+
+- Tested with Kobo software 4.45.23655.
+- Quitting Kinobo restarts the device; after that Kobo's own software is running.
+- Kinobo can use Wi-Fi only if it was on in Kobo's software before you started Kinobo. Leave it
+  switched on there. If Wi-Fi shows as not available, quit Kinobo, turn Wi-Fi on and start Kinobo again.
+- Turn Bluetooth off before you start Kinobo. Bluetooth audio does not work on this device yet.
 
 ## Language
 

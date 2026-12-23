@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kinobo - a reader for the Kobo Clara 2E</title>
-<meta name="description" content="Kinobo is a reader for the Kobo Clara 2E with its own EPUB typesetting, library, search and dictionary lookup. It runs next to Kobo's own software.">
+<title>Kinobo - a reader for the Kobo Clara 2E and Clara Colour</title>
+<meta name="description" content="Kinobo is a reader for the Kobo Clara 2E and Clara Colour with its own EPUB typesetting, library, search and dictionary lookup. It runs next to Kobo's own software.">
 <style>
 :root { color-scheme: light dark; --fg: #1b1b1b; --bg: #fafaf8; --mute: #5c5c5c; --line: #d4d4cf; --card: #ffffff; }
 @media (prefers-color-scheme: dark) { :root { --fg: #ececec; --bg: #161616; --mute: #a0a0a0; --line: #343434; --card: #1f1f1f; } }
@@ -31,7 +31,7 @@ ol li, ul li { margin: .35rem 0; }
 <body>
 <main>
 <h1>Kinobo</h1>
-<p class="lead">A reader for the Kobo Clara 2E.</p>
+<p class="lead">A reader for the Kobo Clara 2E and the Kobo Clara Colour.</p>
 <p>Kinobo runs next to Kobo's own software: you start it from NickelMenu, and when you quit it,
 Nickel comes back. It has its own typesetting engine for EPUB, a library with collections,
 search, dictionary lookup, front light and Wi-Fi handling, and sleep.</p>
@@ -58,6 +58,9 @@ copy it to <code>KOBOeReader/.kobo/</code>, eject, and let the Kobo restart. It 
 <code>/mnt/onboard/.adds/kinobo/</code> with its free fonts and adds a menu entry "Kinobo".</li>
 <li>Start Kinobo from NickelMenu.</li>
 </ol>
+<p>One package fits both devices. On the Clara Colour, turn Wi-Fi on and Bluetooth off in Kobo's own software before
+you start Kinobo; quitting Kinobo restarts the device. More in the
+<a href="https://github.com/romanvesely/kinobo#on-the-clara-colour">README</a>.</p>
 
 <h2>Language</h2>
 <p>Kinobo comes in German and English. To switch, tap Settings &rsaquo; Device options &rsaquo; Languages and keyboard
